@@ -20,10 +20,6 @@ public class RootController {
 
     @Autowired
     private FlightRepository flightRepository;
-    @GetMapping("/")
-    public String home() {
-        return "✅ It's running on port 8080!";
-    }
 
     @GetMapping("/hotel")
     public ResponseEntity<List<Hotel>> getallhotel(){
